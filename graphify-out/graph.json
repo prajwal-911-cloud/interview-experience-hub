@@ -1,0 +1,4427 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "interview_booking_lifecycle",
+        "label": "Interview Booking Lifecycle",
+        "nodes": [
+          "bookings_create",
+          "bookings_statusupdate",
+          "bookings_feedback",
+          "bookings_enforceexpiry"
+        ],
+        "relation": "participate_in",
+        "confidence": "INFERRED",
+        "confidence_score": 0.95,
+        "source_file": "backend/routes/bookings.js"
+      },
+      {
+        "id": "auth_flow",
+        "label": "Authentication Flow",
+        "nodes": [
+          "auth_register",
+          "auth_login",
+          "auth_logout",
+          "auth_requireauth",
+          "authstate_authstate",
+          "apiclient_responseinterceptor"
+        ],
+        "relation": "participate_in",
+        "confidence": "INFERRED",
+        "confidence_score": 0.95,
+        "source_file": "frontend/src/lib/authState.js"
+      },
+      {
+        "id": "role_based_access",
+        "label": "Role-Based Access Control",
+        "nodes": [
+          "auth_requireauth",
+          "bookings_requireauth",
+          "auth_interviewerprofile",
+          "bookings_statusupdate",
+          "bookings_feedback"
+        ],
+        "relation": "participate_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 0.85,
+        "source_file": "backend/routes/bookings.js"
+      },
+      {
+        "id": "interview_workflow",
+        "label": "Interview Workflow",
+        "nodes": [
+          "booking",
+          "dashboardstudent",
+          "dashboardinterviewer",
+          "interviewrequestcard",
+          "approvalcontrols"
+        ],
+        "relation": "participate_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "frontend/src/pages"
+      },
+      {
+        "id": "animation_components",
+        "label": "Animation Components",
+        "nodes": [
+          "springmotion",
+          "jellyscroll",
+          "ripplebutton"
+        ],
+        "relation": "participate_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "frontend/src/components"
+      },
+      {
+        "id": "ui_kit",
+        "label": "UI Component Kit",
+        "nodes": [
+          "liquidglasspanel",
+          "ripplebutton",
+          "starrating",
+          "notificationitem"
+        ],
+        "relation": "participate_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "frontend/src/components"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "seed.js",
+      "file_type": "code",
+      "source_file": "backend/seed.js",
+      "source_location": "L1",
+      "id": "backend_seed_js",
+      "community": 5,
+      "norm_label": "seed.js"
+    },
+    {
+      "label": "fs",
+      "file_type": "code",
+      "source_file": "backend/seed.js",
+      "source_location": "L1",
+      "id": "backend_seed_fs",
+      "community": 5,
+      "norm_label": "fs"
+    },
+    {
+      "label": "path",
+      "file_type": "code",
+      "source_file": "backend/seed.js",
+      "source_location": "L2",
+      "id": "backend_seed_path",
+      "community": 5,
+      "norm_label": "path"
+    },
+    {
+      "label": "bcrypt",
+      "file_type": "code",
+      "source_file": "backend/seed.js",
+      "source_location": "L3",
+      "id": "backend_seed_bcrypt",
+      "community": 5,
+      "norm_label": "bcrypt"
+    },
+    {
+      "label": "usersFile",
+      "file_type": "code",
+      "source_file": "backend/seed.js",
+      "source_location": "L5",
+      "id": "backend_seed_usersfile",
+      "community": 5,
+      "norm_label": "usersfile"
+    },
+    {
+      "label": "bookingsFile",
+      "file_type": "code",
+      "source_file": "backend/seed.js",
+      "source_location": "L6",
+      "id": "backend_seed_bookingsfile",
+      "community": 5,
+      "norm_label": "bookingsfile"
+    },
+    {
+      "label": "dataDir",
+      "file_type": "code",
+      "source_file": "backend/seed.js",
+      "source_location": "L8",
+      "id": "backend_seed_datadir",
+      "community": 5,
+      "norm_label": "datadir"
+    },
+    {
+      "label": "uploadsDir",
+      "file_type": "code",
+      "source_file": "backend/seed.js",
+      "source_location": "L9",
+      "id": "backend_seed_uploadsdir",
+      "community": 5,
+      "norm_label": "uploadsdir"
+    },
+    {
+      "label": "seed()",
+      "file_type": "code",
+      "source_file": "backend/seed.js",
+      "source_location": "L16",
+      "id": "backend_seed_seed",
+      "community": 5,
+      "norm_label": "seed()"
+    },
+    {
+      "label": "server.js",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": "L1",
+      "id": "backend_server_js",
+      "community": 4,
+      "norm_label": "server.js"
+    },
+    {
+      "label": "express",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": "L1",
+      "id": "backend_server_express",
+      "community": 4,
+      "norm_label": "express"
+    },
+    {
+      "label": "cors",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": "L2",
+      "id": "backend_server_cors",
+      "community": 4,
+      "norm_label": "cors"
+    },
+    {
+      "label": "session",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": "L3",
+      "id": "backend_server_session",
+      "community": 4,
+      "norm_label": "session"
+    },
+    {
+      "label": "dotenv",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": "L4",
+      "id": "backend_server_dotenv",
+      "community": 4,
+      "norm_label": "dotenv"
+    },
+    {
+      "label": "path",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": "L5",
+      "id": "backend_server_path",
+      "community": 4,
+      "norm_label": "path"
+    },
+    {
+      "label": "fs",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": "L6",
+      "id": "backend_server_fs",
+      "community": 4,
+      "norm_label": "fs"
+    },
+    {
+      "label": "app",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": "L11",
+      "id": "backend_server_app",
+      "community": 4,
+      "norm_label": "app"
+    },
+    {
+      "label": "dataDir",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": "L23",
+      "id": "backend_server_datadir",
+      "community": 4,
+      "norm_label": "datadir"
+    },
+    {
+      "label": "uploadsDir",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": "L24",
+      "id": "backend_server_uploadsdir",
+      "community": 4,
+      "norm_label": "uploadsdir"
+    },
+    {
+      "label": "ai.js",
+      "file_type": "code",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L1",
+      "id": "backend_routes_ai_js",
+      "community": 7,
+      "norm_label": "ai.js"
+    },
+    {
+      "label": "express",
+      "file_type": "code",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L1",
+      "id": "routes_ai_express",
+      "community": 7,
+      "norm_label": "express"
+    },
+    {
+      "label": "router",
+      "file_type": "code",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L2",
+      "id": "routes_ai_router",
+      "community": 7,
+      "norm_label": "router"
+    },
+    {
+      "label": "OpenAI",
+      "file_type": "code",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L3",
+      "id": "routes_ai_openai",
+      "community": 7,
+      "norm_label": "openai"
+    },
+    {
+      "label": "questions",
+      "file_type": "code",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L63",
+      "id": "routes_ai_questions",
+      "community": 7,
+      "norm_label": "questions"
+    },
+    {
+      "label": "parsed",
+      "file_type": "code",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L66",
+      "id": "routes_ai_parsed",
+      "community": 7,
+      "norm_label": "parsed"
+    },
+    {
+      "label": "keys",
+      "file_type": "code",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L71",
+      "id": "routes_ai_keys",
+      "community": 7,
+      "norm_label": "keys"
+    },
+    {
+      "label": "fallbackQuestions",
+      "file_type": "code",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L90",
+      "id": "routes_ai_fallbackquestions",
+      "community": 7,
+      "norm_label": "fallbackquestions"
+    },
+    {
+      "label": "auth.js",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L1",
+      "id": "backend_routes_auth_js",
+      "community": 2,
+      "norm_label": "auth.js"
+    },
+    {
+      "label": "express",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L1",
+      "id": "routes_auth_express",
+      "community": 2,
+      "norm_label": "express"
+    },
+    {
+      "label": "router",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L2",
+      "id": "routes_auth_router",
+      "community": 2,
+      "norm_label": "router"
+    },
+    {
+      "label": "jsonfile",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L3",
+      "id": "routes_auth_jsonfile",
+      "community": 2,
+      "norm_label": "jsonfile"
+    },
+    {
+      "label": "bcrypt",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L4",
+      "id": "routes_auth_bcrypt",
+      "community": 2,
+      "norm_label": "bcrypt"
+    },
+    {
+      "label": "multer",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L5",
+      "id": "routes_auth_multer",
+      "community": 2,
+      "norm_label": "multer"
+    },
+    {
+      "label": "path",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L6",
+      "id": "routes_auth_path",
+      "community": 2,
+      "norm_label": "path"
+    },
+    {
+      "label": "usersFile",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L8",
+      "id": "routes_auth_usersfile",
+      "community": 2,
+      "norm_label": "usersfile"
+    },
+    {
+      "label": "getUsers()",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L10",
+      "id": "routes_auth_getusers",
+      "community": 2,
+      "norm_label": "getusers()"
+    },
+    {
+      "label": "saveUsers()",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L18",
+      "id": "routes_auth_saveusers",
+      "community": 2,
+      "norm_label": "saveusers()"
+    },
+    {
+      "label": "storage",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L22",
+      "id": "routes_auth_storage",
+      "community": 2,
+      "norm_label": "storage"
+    },
+    {
+      "label": "interviewerProofUpload",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L27",
+      "id": "routes_auth_interviewerproofupload",
+      "community": 2,
+      "norm_label": "interviewerproofupload"
+    },
+    {
+      "label": "requireAuth()",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L39",
+      "id": "routes_auth_requireauth",
+      "community": 2,
+      "norm_label": "requireauth()"
+    },
+    {
+      "label": "users",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L52",
+      "id": "routes_auth_users",
+      "community": 2,
+      "norm_label": "users"
+    },
+    {
+      "label": "newUser",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L59",
+      "id": "routes_auth_newuser",
+      "community": 2,
+      "norm_label": "newuser"
+    },
+    {
+      "label": "years",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L91",
+      "id": "routes_auth_years",
+      "community": 2,
+      "norm_label": "years"
+    },
+    {
+      "label": "index",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L97",
+      "id": "routes_auth_index",
+      "community": 2,
+      "norm_label": "index"
+    },
+    {
+      "label": "user",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L124",
+      "id": "routes_auth_user",
+      "community": 2,
+      "norm_label": "user"
+    },
+    {
+      "label": "latest",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L152",
+      "id": "routes_auth_latest",
+      "community": 2,
+      "norm_label": "latest"
+    },
+    {
+      "label": "interviewers",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L164",
+      "id": "routes_auth_interviewers",
+      "community": 2,
+      "norm_label": "interviewers"
+    },
+    {
+      "label": "bookings.js",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L1",
+      "id": "backend_routes_bookings_js",
+      "community": 1,
+      "norm_label": "bookings.js"
+    },
+    {
+      "label": "express",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L1",
+      "id": "routes_bookings_express",
+      "community": 1,
+      "norm_label": "express"
+    },
+    {
+      "label": "router",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L2",
+      "id": "routes_bookings_router",
+      "community": 1,
+      "norm_label": "router"
+    },
+    {
+      "label": "jsonfile",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L3",
+      "id": "routes_bookings_jsonfile",
+      "community": 1,
+      "norm_label": "jsonfile"
+    },
+    {
+      "label": "multer",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L4",
+      "id": "routes_bookings_multer",
+      "community": 1,
+      "norm_label": "multer"
+    },
+    {
+      "label": "path",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L5",
+      "id": "routes_bookings_path",
+      "community": 1,
+      "norm_label": "path"
+    },
+    {
+      "label": "bookingsFile",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L7",
+      "id": "routes_bookings_bookingsfile",
+      "community": 1,
+      "norm_label": "bookingsfile"
+    },
+    {
+      "label": "usersFile",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L8",
+      "id": "routes_bookings_usersfile",
+      "community": 1,
+      "norm_label": "usersfile"
+    },
+    {
+      "label": "ALLOWED_IMAGE_MIME_TYPES",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L10",
+      "id": "routes_bookings_allowed_image_mime_types",
+      "community": 1,
+      "norm_label": "allowed_image_mime_types"
+    },
+    {
+      "label": "ALLOWED_RESUME_MIME_TYPES",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L11",
+      "id": "routes_bookings_allowed_resume_mime_types",
+      "community": 1,
+      "norm_label": "allowed_resume_mime_types"
+    },
+    {
+      "label": "storage",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L14",
+      "id": "routes_bookings_storage",
+      "community": 1,
+      "norm_label": "storage"
+    },
+    {
+      "label": "uploadPayment",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L19",
+      "id": "routes_bookings_uploadpayment",
+      "community": 1,
+      "norm_label": "uploadpayment"
+    },
+    {
+      "label": "uploadResume",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L30",
+      "id": "routes_bookings_uploadresume",
+      "community": 1,
+      "norm_label": "uploadresume"
+    },
+    {
+      "label": "getBookings()",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L41",
+      "id": "routes_bookings_getbookings",
+      "community": 1,
+      "norm_label": "getbookings()"
+    },
+    {
+      "label": "saveBookings()",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L49",
+      "id": "routes_bookings_savebookings",
+      "community": 1,
+      "norm_label": "savebookings()"
+    },
+    {
+      "label": "getUsers()",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L51",
+      "id": "routes_bookings_getusers",
+      "community": 1,
+      "norm_label": "getusers()"
+    },
+    {
+      "label": "saveUsers()",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L59",
+      "id": "routes_bookings_saveusers",
+      "community": 1,
+      "norm_label": "saveusers()"
+    },
+    {
+      "label": "requireAuth()",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L61",
+      "id": "routes_bookings_requireauth",
+      "community": 1,
+      "norm_label": "requireauth()"
+    },
+    {
+      "label": "normalizeSlots()",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L68",
+      "id": "routes_bookings_normalizeslots",
+      "community": 1,
+      "norm_label": "normalizeslots()"
+    },
+    {
+      "label": "enforceExpiry()",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L95",
+      "id": "routes_bookings_enforceexpiry",
+      "community": 1,
+      "norm_label": "enforceexpiry()"
+    },
+    {
+      "label": "withExpirySaved()",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L136",
+      "id": "routes_bookings_withexpirysaved",
+      "community": 1,
+      "norm_label": "withexpirysaved()"
+    },
+    {
+      "label": "preferredSlots",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L151",
+      "id": "routes_bookings_preferredslots",
+      "community": 1,
+      "norm_label": "preferredslots"
+    },
+    {
+      "label": "bookings",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L157",
+      "id": "routes_bookings_bookings",
+      "community": 1,
+      "norm_label": "bookings"
+    },
+    {
+      "label": "createdAt",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L159",
+      "id": "routes_bookings_createdat",
+      "community": 1,
+      "norm_label": "createdat"
+    },
+    {
+      "label": "newBooking",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L161",
+      "id": "routes_bookings_newbooking",
+      "community": 1,
+      "norm_label": "newbooking"
+    },
+    {
+      "label": "myBookings",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L203",
+      "id": "routes_bookings_mybookings",
+      "community": 1,
+      "norm_label": "mybookings"
+    },
+    {
+      "label": "allowedStatuses",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L217",
+      "id": "routes_bookings_allowedstatuses",
+      "community": 1,
+      "norm_label": "allowedstatuses"
+    },
+    {
+      "label": "index",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L223",
+      "id": "routes_bookings_index",
+      "community": 1,
+      "norm_label": "index"
+    },
+    {
+      "label": "users",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L318",
+      "id": "routes_bookings_users",
+      "community": 1,
+      "norm_label": "users"
+    },
+    {
+      "label": "userIndex",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L319",
+      "id": "routes_bookings_userindex",
+      "community": 1,
+      "norm_label": "userindex"
+    },
+    {
+      "label": "resumeRecord",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L322",
+      "id": "routes_bookings_resumerecord",
+      "community": 1,
+      "norm_label": "resumerecord"
+    },
+    {
+      "label": "student",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L346",
+      "id": "routes_bookings_student",
+      "community": 1,
+      "norm_label": "student"
+    },
+    {
+      "label": "numericRating",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L371",
+      "id": "routes_bookings_numericrating",
+      "community": 1,
+      "norm_label": "numericrating"
+    },
+    {
+      "label": "studentIndex",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L377",
+      "id": "routes_bookings_studentindex",
+      "community": 1,
+      "norm_label": "studentindex"
+    },
+    {
+      "label": "resumeIndex",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L381",
+      "id": "routes_bookings_resumeindex",
+      "community": 1,
+      "norm_label": "resumeindex"
+    },
+    {
+      "label": "ratingRecord",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L384",
+      "id": "routes_bookings_ratingrecord",
+      "community": 1,
+      "norm_label": "ratingrecord"
+    },
+    {
+      "label": "eslint.config.js",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L1",
+      "id": "frontend_eslint_config_js",
+      "community": 15,
+      "norm_label": "eslint.config.js"
+    },
+    {
+      "label": "vite.config.js",
+      "file_type": "code",
+      "source_file": "frontend/vite.config.js",
+      "source_location": "L1",
+      "id": "frontend_vite_config_js",
+      "community": 16,
+      "norm_label": "vite.config.js"
+    },
+    {
+      "label": "App.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_app_jsx",
+      "community": 0,
+      "norm_label": "app.jsx"
+    },
+    {
+      "label": "App()",
+      "file_type": "code",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L13",
+      "id": "src_app_app",
+      "community": 0,
+      "norm_label": "app()"
+    },
+    {
+      "label": "main.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_main_jsx",
+      "community": 0,
+      "norm_label": "main.jsx"
+    },
+    {
+      "label": "Footer.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Footer.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_footer_jsx",
+      "community": 0,
+      "norm_label": "footer.jsx"
+    },
+    {
+      "label": "Footer()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Footer.jsx",
+      "source_location": "L1",
+      "id": "components_footer_footer",
+      "community": 0,
+      "norm_label": "footer()"
+    },
+    {
+      "label": "Header.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_header_jsx",
+      "community": 0,
+      "norm_label": "header.jsx"
+    },
+    {
+      "label": "Header()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "L8",
+      "id": "components_header_header",
+      "community": 0,
+      "norm_label": "header()"
+    },
+    {
+      "label": "SpringMotion.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/SpringMotion.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_springmotion_jsx",
+      "community": 9,
+      "norm_label": "springmotion.jsx"
+    },
+    {
+      "label": "SpringMotion()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/SpringMotion.jsx",
+      "source_location": "L3",
+      "id": "components_springmotion_springmotion",
+      "community": 9,
+      "norm_label": "springmotion()"
+    },
+    {
+      "label": "LiquidGlassPanel.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/LiquidGlassPanel.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_liquidglasspanel_jsx",
+      "community": 0,
+      "norm_label": "liquidglasspanel.jsx"
+    },
+    {
+      "label": "LiquidGlassPanel()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/LiquidGlassPanel.jsx",
+      "source_location": "L1",
+      "id": "components_liquidglasspanel_liquidglasspanel",
+      "community": 0,
+      "norm_label": "liquidglasspanel()"
+    },
+    {
+      "label": "RippleButton.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/RippleButton.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_ripplebutton_jsx",
+      "community": 0,
+      "norm_label": "ripplebutton.jsx"
+    },
+    {
+      "label": "RippleButton()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/RippleButton.jsx",
+      "source_location": "L3",
+      "id": "components_ripplebutton_ripplebutton",
+      "community": 0,
+      "norm_label": "ripplebutton()"
+    },
+    {
+      "label": "SlotSelector.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/SlotSelector.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_slotselector_jsx",
+      "community": 14,
+      "norm_label": "slotselector.jsx"
+    },
+    {
+      "label": "SlotSelector()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/SlotSelector.jsx",
+      "source_location": "L1",
+      "id": "components_slotselector_slotselector",
+      "community": 14,
+      "norm_label": "slotselector()"
+    },
+    {
+      "label": "NotificationItem.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/NotificationItem.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_notificationitem_jsx",
+      "community": 0,
+      "norm_label": "notificationitem.jsx"
+    },
+    {
+      "label": "NotificationItem()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/NotificationItem.jsx",
+      "source_location": "L1",
+      "id": "components_notificationitem_notificationitem",
+      "community": 0,
+      "norm_label": "notificationitem()"
+    },
+    {
+      "label": "InterviewRequestCard.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/InterviewRequestCard.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_interviewrequestcard_jsx",
+      "community": 0,
+      "norm_label": "interviewrequestcard.jsx"
+    },
+    {
+      "label": "InterviewRequestCard()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/InterviewRequestCard.jsx",
+      "source_location": "L3",
+      "id": "components_interviewrequestcard_interviewrequestcard",
+      "community": 0,
+      "norm_label": "interviewrequestcard()"
+    },
+    {
+      "label": "ApprovalControls.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ApprovalControls.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_approvalcontrols_jsx",
+      "community": 0,
+      "norm_label": "approvalcontrols.jsx"
+    },
+    {
+      "label": "ApprovalControls()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ApprovalControls.jsx",
+      "source_location": "L4",
+      "id": "components_approvalcontrols_approvalcontrols",
+      "community": 0,
+      "norm_label": "approvalcontrols()"
+    },
+    {
+      "label": "ResumeUploadPanel.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ResumeUploadPanel.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_resumeuploadpanel_jsx",
+      "community": 0,
+      "norm_label": "resumeuploadpanel.jsx"
+    },
+    {
+      "label": "ResumeUploadPanel()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ResumeUploadPanel.jsx",
+      "source_location": "L5",
+      "id": "components_resumeuploadpanel_resumeuploadpanel",
+      "community": 0,
+      "norm_label": "resumeuploadpanel()"
+    },
+    {
+      "label": "StarRating.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/StarRating.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_starrating_jsx",
+      "community": 0,
+      "norm_label": "starrating.jsx"
+    },
+    {
+      "label": "StarRating()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/StarRating.jsx",
+      "source_location": "L1",
+      "id": "components_starrating_starrating",
+      "community": 0,
+      "norm_label": "starrating()"
+    },
+    {
+      "label": "JellyScroll.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/JellyScroll.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_jellyscroll_jsx",
+      "community": 13,
+      "norm_label": "jellyscroll.jsx"
+    },
+    {
+      "label": "JellyScroll()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/JellyScroll.jsx",
+      "source_location": "L3",
+      "id": "components_jellyscroll_jellyscroll",
+      "community": 13,
+      "norm_label": "jellyscroll()"
+    },
+    {
+      "label": "ResumeViewer.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_resumeviewer_jsx",
+      "community": 0,
+      "norm_label": "resumeviewer.jsx"
+    },
+    {
+      "label": "ResumeViewer()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": "L6",
+      "id": "components_resumeviewer_resumeviewer",
+      "community": 0,
+      "norm_label": "resumeviewer()"
+    },
+    {
+      "label": "AIPractice.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_pages_aipractice_jsx",
+      "community": 0,
+      "norm_label": "aipractice.jsx"
+    },
+    {
+      "label": "AIPractice()",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": "L6",
+      "id": "pages_aipractice_aipractice",
+      "community": 0,
+      "norm_label": "aipractice()"
+    },
+    {
+      "label": "Booking.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_pages_booking_jsx",
+      "community": 0,
+      "norm_label": "booking.jsx"
+    },
+    {
+      "label": "Booking()",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "L8",
+      "id": "pages_booking_booking",
+      "community": 0,
+      "norm_label": "booking()"
+    },
+    {
+      "label": "DashboardInterviewer.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_pages_dashboardinterviewer_jsx",
+      "community": 0,
+      "norm_label": "dashboardinterviewer.jsx"
+    },
+    {
+      "label": "DashboardInterviewer()",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "L8",
+      "id": "pages_dashboardinterviewer_dashboardinterviewer",
+      "community": 0,
+      "norm_label": "dashboardinterviewer()"
+    },
+    {
+      "label": "DashboardStudent.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_pages_dashboardstudent_jsx",
+      "community": 0,
+      "norm_label": "dashboardstudent.jsx"
+    },
+    {
+      "label": "DashboardStudent()",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "L11",
+      "id": "pages_dashboardstudent_dashboardstudent",
+      "community": 0,
+      "norm_label": "dashboardstudent()"
+    },
+    {
+      "label": "Home.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Home.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_pages_home_jsx",
+      "community": 9,
+      "norm_label": "home.jsx"
+    },
+    {
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Home.jsx",
+      "source_location": "L4",
+      "id": "pages_home_home",
+      "community": 9,
+      "norm_label": "home()"
+    },
+    {
+      "label": "Login.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_pages_login_jsx",
+      "community": 0,
+      "norm_label": "login.jsx"
+    },
+    {
+      "label": "Login()",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "L8",
+      "id": "pages_login_login",
+      "community": 0,
+      "norm_label": "login()"
+    },
+    {
+      "label": "Register.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_pages_register_jsx",
+      "community": 0,
+      "norm_label": "register.jsx"
+    },
+    {
+      "label": "Register()",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "L8",
+      "id": "pages_register_register",
+      "community": 0,
+      "norm_label": "register()"
+    },
+    {
+      "label": "authState.js",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L1",
+      "id": "frontend_src_lib_authstate_js",
+      "community": 0,
+      "norm_label": "authstate.js"
+    },
+    {
+      "label": "AUTH_STATES",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L3",
+      "id": "lib_authstate_auth_states",
+      "community": 0,
+      "norm_label": "auth_states"
+    },
+    {
+      "label": "getAuthState()",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L9",
+      "id": "lib_authstate_getauthstate",
+      "community": 0,
+      "norm_label": "getauthstate()"
+    },
+    {
+      "label": "setAuthState()",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L15",
+      "id": "lib_authstate_setauthstate",
+      "community": 0,
+      "norm_label": "setauthstate()"
+    },
+    {
+      "label": "markAuthenticated()",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L19",
+      "id": "lib_authstate_markauthenticated",
+      "community": 0,
+      "norm_label": "markauthenticated()"
+    },
+    {
+      "label": "markUnauthenticated()",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L24",
+      "id": "lib_authstate_markunauthenticated",
+      "community": 0,
+      "norm_label": "markunauthenticated()"
+    },
+    {
+      "label": "apiClient.js",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": "L1",
+      "id": "frontend_src_lib_apiclient_js",
+      "community": 0,
+      "norm_label": "apiclient.js"
+    },
+    {
+      "label": "api",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": "L4",
+      "id": "lib_apiclient_api",
+      "community": 0,
+      "norm_label": "api"
+    },
+    {
+      "label": "getApiErrorMessage()",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": "L21",
+      "id": "lib_apiclient_getapierrormessage",
+      "community": 0,
+      "norm_label": "getapierrormessage()"
+    },
+    {
+      "label": "Express Server",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "server_server",
+      "community": 8,
+      "norm_label": "express server"
+    },
+    {
+      "label": "Express App",
+      "file_type": "code",
+      "source_file": "backend/server.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "server_app",
+      "community": 8,
+      "norm_label": "express app"
+    },
+    {
+      "label": "Seed Function",
+      "file_type": "code",
+      "source_file": "backend/seed.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "seed_seed",
+      "community": 6,
+      "norm_label": "seed function"
+    },
+    {
+      "label": "Auth Routes Module",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "auth_routes",
+      "community": 8,
+      "norm_label": "auth routes module"
+    },
+    {
+      "label": "Register Route",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "auth_register",
+      "community": 6,
+      "norm_label": "register route"
+    },
+    {
+      "label": "Login Route",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "auth_login",
+      "community": 6,
+      "norm_label": "login route"
+    },
+    {
+      "label": "Logout Route",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "auth_logout",
+      "community": 17,
+      "norm_label": "logout route"
+    },
+    {
+      "label": "RequireAuth Middleware",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "auth_requireauth",
+      "community": 6,
+      "norm_label": "requireauth middleware"
+    },
+    {
+      "label": "Interviewer Profile Route",
+      "file_type": "code",
+      "source_file": "backend/routes/auth.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "auth_interviewerprofile",
+      "community": 18,
+      "norm_label": "interviewer profile route"
+    },
+    {
+      "label": "Bookings Routes Module",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "bookings_routes",
+      "community": 8,
+      "norm_label": "bookings routes module"
+    },
+    {
+      "label": "Create Booking Route",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "bookings_create",
+      "community": 6,
+      "norm_label": "create booking route"
+    },
+    {
+      "label": "Update Booking Status Route",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "bookings_statusupdate",
+      "community": 6,
+      "norm_label": "update booking status route"
+    },
+    {
+      "label": "Submit Feedback Route",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "bookings_feedback",
+      "community": 6,
+      "norm_label": "submit feedback route"
+    },
+    {
+      "label": "Enforce Expiry Function",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "bookings_enforceexpiry",
+      "community": 6,
+      "norm_label": "enforce expiry function"
+    },
+    {
+      "label": "RequireAuth Middleware",
+      "file_type": "code",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "bookings_requireauth",
+      "community": 6,
+      "norm_label": "requireauth middleware"
+    },
+    {
+      "label": "AI Practice Questions Route",
+      "file_type": "code",
+      "source_file": "backend/routes/ai.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "ai_practice",
+      "community": 8,
+      "norm_label": "ai practice questions route"
+    },
+    {
+      "label": "OpenAI Client",
+      "file_type": "code",
+      "source_file": "backend/routes/ai.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "ai_openai",
+      "community": 8,
+      "norm_label": "openai client"
+    },
+    {
+      "label": "React App Component",
+      "file_type": "code",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "app_app",
+      "community": 11,
+      "norm_label": "react app component"
+    },
+    {
+      "label": "React Router",
+      "file_type": "code",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "app_router",
+      "community": 11,
+      "norm_label": "react router"
+    },
+    {
+      "label": "React Entry Point",
+      "file_type": "code",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "main_main",
+      "community": 11,
+      "norm_label": "react entry point"
+    },
+    {
+      "label": "Auth State Module",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "authstate_authstate",
+      "community": 10,
+      "norm_label": "auth state module"
+    },
+    {
+      "label": "ieh:auth-changed Custom Event",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "authstate_iehaftautochanged",
+      "community": 10,
+      "norm_label": "ieh:auth-changed custom event"
+    },
+    {
+      "label": "Axios API Client",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "apiclient_api",
+      "community": 10,
+      "norm_label": "axios api client"
+    },
+    {
+      "label": "Response Interceptor",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "apiclient_responseinterceptor",
+      "community": 10,
+      "norm_label": "response interceptor"
+    },
+    {
+      "label": "Interview Experience Hub Documentation",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "app_readme",
+      "community": 19,
+      "norm_label": "interview experience hub documentation"
+    },
+    {
+      "label": "Demo Walkthrough Script",
+      "file_type": "document",
+      "source_file": "demo-script.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "app_demoscript",
+      "community": 20,
+      "norm_label": "demo walkthrough script"
+    },
+    {
+      "label": "Vite Template Documentation",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_vite",
+      "community": 21,
+      "norm_label": "vite template documentation"
+    },
+    {
+      "label": "Header Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": null,
+      "id": "header",
+      "community": 3,
+      "norm_label": "header component"
+    },
+    {
+      "label": "SpringMotion Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/SpringMotion.jsx",
+      "source_location": null,
+      "id": "springmotion",
+      "community": 12,
+      "norm_label": "springmotion component"
+    },
+    {
+      "label": "LiquidGlassPanel Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/LiquidGlassPanel.jsx",
+      "source_location": null,
+      "id": "liquidglasspanel",
+      "community": 3,
+      "norm_label": "liquidglasspanel component"
+    },
+    {
+      "label": "RippleButton Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/RippleButton.jsx",
+      "source_location": null,
+      "id": "ripplebutton",
+      "community": 3,
+      "norm_label": "ripplebutton component"
+    },
+    {
+      "label": "SlotSelector Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/SlotSelector.jsx",
+      "source_location": null,
+      "id": "slotselector",
+      "community": 3,
+      "norm_label": "slotselector component"
+    },
+    {
+      "label": "NotificationItem Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/NotificationItem.jsx",
+      "source_location": null,
+      "id": "notificationitem",
+      "community": 3,
+      "norm_label": "notificationitem component"
+    },
+    {
+      "label": "InterviewRequestCard Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/InterviewRequestCard.jsx",
+      "source_location": null,
+      "id": "interviewrequestcard",
+      "community": 3,
+      "norm_label": "interviewrequestcard component"
+    },
+    {
+      "label": "ApprovalControls Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ApprovalControls.jsx",
+      "source_location": null,
+      "id": "approvalcontrols",
+      "community": 3,
+      "norm_label": "approvalcontrols component"
+    },
+    {
+      "label": "ResumeUploadPanel Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ResumeUploadPanel.jsx",
+      "source_location": null,
+      "id": "resumeuploadpanel",
+      "community": 3,
+      "norm_label": "resumeuploadpanel component"
+    },
+    {
+      "label": "StarRating Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/StarRating.jsx",
+      "source_location": null,
+      "id": "starrating",
+      "community": 3,
+      "norm_label": "starrating component"
+    },
+    {
+      "label": "JellyScroll Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/JellyScroll.jsx",
+      "source_location": null,
+      "id": "jellyscroll",
+      "community": 12,
+      "norm_label": "jellyscroll component"
+    },
+    {
+      "label": "ResumeViewer Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": null,
+      "id": "resumeviewer",
+      "community": 3,
+      "norm_label": "resumeviewer component"
+    },
+    {
+      "label": "AIPractice Page",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": null,
+      "id": "aipractice",
+      "community": 3,
+      "norm_label": "aipractice page"
+    },
+    {
+      "label": "Booking Page",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": null,
+      "id": "booking",
+      "community": 3,
+      "norm_label": "booking page"
+    },
+    {
+      "label": "DashboardInterviewer Page",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": null,
+      "id": "dashboardinterviewer",
+      "community": 3,
+      "norm_label": "dashboardinterviewer page"
+    },
+    {
+      "label": "DashboardStudent Page",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": null,
+      "id": "dashboardstudent",
+      "community": 3,
+      "norm_label": "dashboardstudent page"
+    },
+    {
+      "label": "Home Page",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Home.jsx",
+      "source_location": null,
+      "id": "home",
+      "community": 12,
+      "norm_label": "home page"
+    },
+    {
+      "label": "Login Page",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": null,
+      "id": "login",
+      "community": 3,
+      "norm_label": "login page"
+    },
+    {
+      "label": "Register Page",
+      "file_type": "code",
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": null,
+      "id": "register",
+      "community": 3,
+      "norm_label": "register page"
+    },
+    {
+      "label": "Footer Component",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Footer.jsx",
+      "source_location": null,
+      "id": "footer",
+      "community": 3,
+      "norm_label": "footer component"
+    },
+    {
+      "label": "ESLint Configuration",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": null,
+      "id": "eslint_config",
+      "community": 22,
+      "norm_label": "eslint configuration"
+    },
+    {
+      "label": "Vite Configuration",
+      "file_type": "code",
+      "source_file": "frontend/vite.config.js",
+      "source_location": null,
+      "id": "vite_config",
+      "community": 23,
+      "norm_label": "vite configuration"
+    },
+    {
+      "label": "API Client Utility",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": null,
+      "id": "apiclient",
+      "community": 3,
+      "norm_label": "api client utility"
+    },
+    {
+      "label": "Auth State Utility",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": null,
+      "id": "authstate",
+      "community": 3,
+      "norm_label": "auth state utility"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/seed.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "backend_seed_js",
+      "target": "backend_seed_fs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/seed.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "backend_seed_js",
+      "target": "backend_seed_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/seed.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "backend_seed_js",
+      "target": "backend_seed_bcrypt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/seed.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "backend_seed_js",
+      "target": "backend_seed_usersfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/seed.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "backend_seed_js",
+      "target": "backend_seed_bookingsfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/seed.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "backend_seed_js",
+      "target": "backend_seed_datadir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/seed.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "backend_seed_js",
+      "target": "backend_seed_uploadsdir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/seed.js",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "backend_seed_js",
+      "target": "backend_seed_seed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/server.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "backend_server_js",
+      "target": "backend_server_express",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/server.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "backend_server_js",
+      "target": "backend_server_cors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/server.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "backend_server_js",
+      "target": "backend_server_session",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/server.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_server_js",
+      "target": "backend_server_dotenv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/server.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "backend_server_js",
+      "target": "backend_server_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/server.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "backend_server_js",
+      "target": "backend_server_fs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/server.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "backend_server_js",
+      "target": "backend_server_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/server.js",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "backend_server_js",
+      "target": "backend_server_datadir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/server.js",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "backend_server_js",
+      "target": "backend_server_uploadsdir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "backend_routes_ai_js",
+      "target": "routes_ai_express",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "backend_routes_ai_js",
+      "target": "routes_ai_router",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "backend_routes_ai_js",
+      "target": "routes_ai_openai",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "backend_routes_ai_js",
+      "target": "routes_ai_questions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "backend_routes_ai_js",
+      "target": "routes_ai_parsed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "backend_routes_ai_js",
+      "target": "routes_ai_keys",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/ai.js",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "backend_routes_ai_js",
+      "target": "routes_ai_fallbackquestions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_express",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_router",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_jsonfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_bcrypt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_multer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_usersfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_getusers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_saveusers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_interviewerproofupload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_requireauth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L163",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_users",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_newuser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_years",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L124",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_user",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L152",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_latest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/auth.js",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "backend_routes_auth_js",
+      "target": "routes_auth_interviewers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_express",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_router",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_jsonfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_multer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_bookingsfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_usersfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_allowed_image_mime_types",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_allowed_resume_mime_types",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_uploadpayment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_uploadresume",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_getbookings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_savebookings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_getusers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_saveusers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_requireauth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_normalizeslots",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_enforceexpiry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_withexpirysaved",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L151",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_preferredslots",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L283",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_bookings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L159",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_createdat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_newbooking",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L203",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_mybookings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L217",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_allowedstatuses",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L284",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L376",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_users",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L319",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_userindex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L322",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_resumerecord",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L356",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_student",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L371",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_numericrating",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L377",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_studentindex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L381",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_resumeindex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L384",
+      "weight": 1.0,
+      "source": "backend_routes_bookings_js",
+      "target": "routes_bookings_ratingrecord",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L137",
+      "weight": 1.0,
+      "source": "routes_bookings_withexpirysaved",
+      "target": "routes_bookings_getbookings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L139",
+      "weight": 1.0,
+      "source": "routes_bookings_withexpirysaved",
+      "target": "routes_bookings_savebookings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/routes/bookings.js",
+      "source_location": "L138",
+      "weight": 1.0,
+      "source": "routes_bookings_withexpirysaved",
+      "target": "routes_bookings_enforceexpiry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_pages_home_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_pages_register_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_pages_login_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_pages_dashboardstudent_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_pages_dashboardinterviewer_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_pages_booking_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_pages_aipractice_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_components_header_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_components_footer_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_components_jellyscroll_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "src_app_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_main_jsx",
+      "target": "frontend_src_app_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Footer.jsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "frontend_src_components_footer_jsx",
+      "target": "components_footer_footer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_components_header_jsx",
+      "target": "frontend_src_lib_apiclient_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_components_header_jsx",
+      "target": "lib_apiclient_getapierrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_components_header_jsx",
+      "target": "frontend_src_lib_authstate_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_components_header_jsx",
+      "target": "lib_authstate_auth_states",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_components_header_jsx",
+      "target": "lib_authstate_getauthstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_components_header_jsx",
+      "target": "lib_authstate_markauthenticated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_components_header_jsx",
+      "target": "lib_authstate_setauthstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_src_components_header_jsx",
+      "target": "components_header_header",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/SpringMotion.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_components_springmotion_jsx",
+      "target": "components_springmotion_springmotion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Home.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_pages_home_jsx",
+      "target": "frontend_src_components_springmotion_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/LiquidGlassPanel.jsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "frontend_src_components_liquidglasspanel_jsx",
+      "target": "components_liquidglasspanel_liquidglasspanel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/InterviewRequestCard.jsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "frontend_src_components_interviewrequestcard_jsx",
+      "target": "frontend_src_components_liquidglasspanel_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_pages_aipractice_jsx",
+      "target": "frontend_src_components_liquidglasspanel_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_pages_booking_jsx",
+      "target": "frontend_src_components_liquidglasspanel_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_pages_login_jsx",
+      "target": "frontend_src_components_liquidglasspanel_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_pages_register_jsx",
+      "target": "frontend_src_components_liquidglasspanel_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/RippleButton.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_components_ripplebutton_jsx",
+      "target": "components_ripplebutton_ripplebutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ApprovalControls.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_components_approvalcontrols_jsx",
+      "target": "frontend_src_components_ripplebutton_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ResumeUploadPanel.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_components_resumeuploadpanel_jsx",
+      "target": "frontend_src_components_ripplebutton_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_components_resumeviewer_jsx",
+      "target": "frontend_src_components_ripplebutton_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_pages_aipractice_jsx",
+      "target": "frontend_src_components_ripplebutton_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_src_pages_booking_jsx",
+      "target": "frontend_src_components_ripplebutton_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_src_pages_login_jsx",
+      "target": "frontend_src_components_ripplebutton_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_src_pages_register_jsx",
+      "target": "frontend_src_components_ripplebutton_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/SlotSelector.jsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "frontend_src_components_slotselector_jsx",
+      "target": "components_slotselector_slotselector",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_pages_booking_jsx",
+      "target": "frontend_src_components_slotselector_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/NotificationItem.jsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "frontend_src_components_notificationitem_jsx",
+      "target": "components_notificationitem_notificationitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardinterviewer_jsx",
+      "target": "frontend_src_components_notificationitem_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardstudent_jsx",
+      "target": "frontend_src_components_notificationitem_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/InterviewRequestCard.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_components_interviewrequestcard_jsx",
+      "target": "components_interviewrequestcard_interviewrequestcard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardinterviewer_jsx",
+      "target": "frontend_src_components_interviewrequestcard_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardstudent_jsx",
+      "target": "frontend_src_components_interviewrequestcard_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ApprovalControls.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_components_approvalcontrols_jsx",
+      "target": "components_approvalcontrols_approvalcontrols",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardinterviewer_jsx",
+      "target": "frontend_src_components_approvalcontrols_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ResumeUploadPanel.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_components_resumeuploadpanel_jsx",
+      "target": "frontend_src_lib_apiclient_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ResumeUploadPanel.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_components_resumeuploadpanel_jsx",
+      "target": "lib_apiclient_getapierrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ResumeUploadPanel.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_components_resumeuploadpanel_jsx",
+      "target": "components_resumeuploadpanel_resumeuploadpanel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardstudent_jsx",
+      "target": "frontend_src_components_resumeuploadpanel_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/StarRating.jsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "frontend_src_components_starrating_jsx",
+      "target": "components_starrating_starrating",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_components_resumeviewer_jsx",
+      "target": "frontend_src_components_starrating_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardstudent_jsx",
+      "target": "frontend_src_components_starrating_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/JellyScroll.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_components_jellyscroll_jsx",
+      "target": "components_jellyscroll_jellyscroll",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_components_resumeviewer_jsx",
+      "target": "frontend_src_lib_apiclient_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_components_resumeviewer_jsx",
+      "target": "lib_apiclient_getapierrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_src_components_resumeviewer_jsx",
+      "target": "components_resumeviewer_resumeviewer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardinterviewer_jsx",
+      "target": "frontend_src_components_resumeviewer_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_pages_aipractice_jsx",
+      "target": "frontend_src_lib_apiclient_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_pages_aipractice_jsx",
+      "target": "lib_apiclient_getapierrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_src_pages_aipractice_jsx",
+      "target": "pages_aipractice_aipractice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_pages_booking_jsx",
+      "target": "frontend_src_lib_apiclient_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_pages_booking_jsx",
+      "target": "lib_apiclient_getapierrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_src_pages_booking_jsx",
+      "target": "pages_booking_booking",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardinterviewer_jsx",
+      "target": "frontend_src_lib_apiclient_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardinterviewer_jsx",
+      "target": "lib_apiclient_getapierrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardinterviewer_jsx",
+      "target": "pages_dashboardinterviewer_dashboardinterviewer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardstudent_jsx",
+      "target": "frontend_src_lib_apiclient_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardstudent_jsx",
+      "target": "lib_apiclient_getapierrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "frontend_src_pages_dashboardstudent_jsx",
+      "target": "pages_dashboardstudent_dashboardstudent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Home.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_pages_home_jsx",
+      "target": "pages_home_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_pages_login_jsx",
+      "target": "frontend_src_lib_apiclient_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_pages_login_jsx",
+      "target": "lib_apiclient_getapierrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_pages_login_jsx",
+      "target": "frontend_src_lib_authstate_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_pages_login_jsx",
+      "target": "lib_authstate_markauthenticated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_src_pages_login_jsx",
+      "target": "pages_login_login",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_pages_register_jsx",
+      "target": "frontend_src_lib_apiclient_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_pages_register_jsx",
+      "target": "lib_apiclient_getapierrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_pages_register_jsx",
+      "target": "frontend_src_lib_authstate_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_pages_register_jsx",
+      "target": "lib_authstate_markauthenticated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_src_pages_register_jsx",
+      "target": "pages_register_register",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_lib_authstate_js",
+      "target": "lib_authstate_auth_states",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "frontend_src_lib_authstate_js",
+      "target": "lib_authstate_getauthstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "frontend_src_lib_authstate_js",
+      "target": "lib_authstate_setauthstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "frontend_src_lib_authstate_js",
+      "target": "lib_authstate_markauthenticated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "frontend_src_lib_authstate_js",
+      "target": "lib_authstate_markunauthenticated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_lib_apiclient_js",
+      "target": "frontend_src_lib_authstate_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_lib_apiclient_js",
+      "target": "lib_authstate_auth_states",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "lib_authstate_markauthenticated",
+      "target": "lib_authstate_setauthstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "lib_authstate_markunauthenticated",
+      "target": "lib_authstate_setauthstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_lib_apiclient_js",
+      "target": "lib_authstate_setauthstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_lib_apiclient_js",
+      "target": "lib_apiclient_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "frontend_src_lib_apiclient_js",
+      "target": "lib_apiclient_getapierrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "backend/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_app",
+      "target": "server_server"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "backend/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_app",
+      "target": "auth_routes"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "backend/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_app",
+      "target": "bookings_routes"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "backend/server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_app",
+      "target": "ai_practice"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "backend/seed.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "seed_seed",
+      "target": "auth_register"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "backend/routes/auth.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "auth_register",
+      "target": "auth_requireauth"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "backend/routes/auth.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "auth_login",
+      "target": "auth_requireauth"
+    },
+    {
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "backend/routes/auth.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "auth_requireauth",
+      "target": "bookings_requireauth"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "bookings_statusupdate",
+      "target": "auth_requireauth"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "bookings_create",
+      "target": "bookings_enforceexpiry"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "bookings_create",
+      "target": "bookings_statusupdate"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "bookings_statusupdate",
+      "target": "bookings_enforceexpiry"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "bookings_statusupdate",
+      "target": "bookings_feedback"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "backend/routes/bookings.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "bookings_feedback",
+      "target": "bookings_requireauth"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "backend/routes/ai.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "ai_practice",
+      "target": "ai_openai"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/App.jsx",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "app_app",
+      "target": "app_router"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/main.jsx",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "main_main",
+      "target": "app_app"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "apiclient_responseinterceptor",
+      "target": "authstate_authstate"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/lib/authState.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "authstate_authstate",
+      "target": "authstate_iehaftautochanged"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/lib/apiClient.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "apiclient_api",
+      "target": "apiclient_responseinterceptor"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "source": "header",
+      "target": "apiclient"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": "line 4",
+      "weight": 1.0,
+      "source": "header",
+      "target": "authstate"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "header",
+      "target": "login"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "frontend/src/components/Header.jsx",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "header",
+      "target": "register"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Home.jsx",
+      "source_location": "line 7",
+      "weight": 1.0,
+      "source": "home",
+      "target": "springmotion"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "frontend/src/components",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "springmotion",
+      "target": "jellyscroll"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/InterviewRequestCard.jsx",
+      "source_location": "line 14",
+      "weight": 1.0,
+      "source": "interviewrequestcard",
+      "target": "liquidglasspanel"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "source": "aipractice",
+      "target": "liquidglasspanel"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "line 5",
+      "weight": 1.0,
+      "source": "booking",
+      "target": "liquidglasspanel"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "line 5",
+      "weight": 1.0,
+      "source": "login",
+      "target": "liquidglasspanel"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "line 5",
+      "weight": 1.0,
+      "source": "register",
+      "target": "liquidglasspanel"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/ApprovalControls.jsx",
+      "source_location": "lines 44,47,50",
+      "weight": 1.0,
+      "source": "approvalcontrols",
+      "target": "ripplebutton"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/ResumeUploadPanel.jsx",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "source": "resumeuploadpanel",
+      "target": "ripplebutton"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": "line 4",
+      "weight": 1.0,
+      "source": "resumeviewer",
+      "target": "ripplebutton"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": "line 4",
+      "weight": 1.0,
+      "source": "aipractice",
+      "target": "ripplebutton"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "line 6",
+      "weight": 1.0,
+      "source": "booking",
+      "target": "ripplebutton"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "line 6",
+      "weight": 1.0,
+      "source": "login",
+      "target": "ripplebutton"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "line 6",
+      "weight": 1.0,
+      "source": "register",
+      "target": "ripplebutton"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "line 73",
+      "weight": 1.0,
+      "source": "booking",
+      "target": "slotselector"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "line 102",
+      "weight": 1.0,
+      "source": "dashboardinterviewer",
+      "target": "notificationitem"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "line 86",
+      "weight": 1.0,
+      "source": "dashboardstudent",
+      "target": "notificationitem"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "line 75",
+      "weight": 1.0,
+      "source": "dashboardinterviewer",
+      "target": "interviewrequestcard"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "line 74",
+      "weight": 1.0,
+      "source": "dashboardstudent",
+      "target": "interviewrequestcard"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "line 77",
+      "weight": 1.0,
+      "source": "dashboardinterviewer",
+      "target": "approvalcontrols"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "frontend/src/components",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "starrating",
+      "target": "approvalcontrols"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/ResumeUploadPanel.jsx",
+      "source_location": "line 2",
+      "weight": 1.0,
+      "source": "resumeuploadpanel",
+      "target": "apiclient"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "line 111",
+      "weight": 1.0,
+      "source": "dashboardstudent",
+      "target": "resumeuploadpanel"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": "line 48",
+      "weight": 1.0,
+      "source": "resumeviewer",
+      "target": "starrating"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "lines 124,158",
+      "weight": 1.0,
+      "source": "dashboardstudent",
+      "target": "starrating"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components/ResumeViewer.jsx",
+      "source_location": "line 2",
+      "weight": 1.0,
+      "source": "resumeviewer",
+      "target": "apiclient"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "line 110",
+      "weight": 1.0,
+      "source": "dashboardinterviewer",
+      "target": "resumeviewer"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/AIPractice.jsx",
+      "source_location": "line 2",
+      "weight": 1.0,
+      "source": "aipractice",
+      "target": "apiclient"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Booking.jsx",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "source": "booking",
+      "target": "apiclient"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "frontend/src/components/Footer.jsx",
+      "source_location": "line 6",
+      "weight": 1.0,
+      "source": "footer",
+      "target": "booking"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "frontend/src/pages",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "booking",
+      "target": "dashboardstudent"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/DashboardInterviewer.jsx",
+      "source_location": "line 2",
+      "weight": 1.0,
+      "source": "dashboardinterviewer",
+      "target": "apiclient"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "frontend/src/pages",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "dashboardinterviewer",
+      "target": "dashboardstudent"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/DashboardStudent.jsx",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "source": "dashboardstudent",
+      "target": "apiclient"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "source": "login",
+      "target": "apiclient"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Login.jsx",
+      "source_location": "line 4",
+      "weight": 1.0,
+      "source": "login",
+      "target": "authstate"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "source": "register",
+      "target": "apiclient"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages/Register.jsx",
+      "source_location": "line 4",
+      "weight": 1.0,
+      "source": "register",
+      "target": "authstate"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "interview_booking_lifecycle",
+      "label": "Interview Booking Lifecycle",
+      "nodes": [
+        "bookings_create",
+        "bookings_statusupdate",
+        "bookings_feedback",
+        "bookings_enforceexpiry"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "backend/routes/bookings.js"
+    },
+    {
+      "id": "auth_flow",
+      "label": "Authentication Flow",
+      "nodes": [
+        "auth_register",
+        "auth_login",
+        "auth_logout",
+        "auth_requireauth",
+        "authstate_authstate",
+        "apiclient_responseinterceptor"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "frontend/src/lib/authState.js"
+    },
+    {
+      "id": "role_based_access",
+      "label": "Role-Based Access Control",
+      "nodes": [
+        "auth_requireauth",
+        "bookings_requireauth",
+        "auth_interviewerprofile",
+        "bookings_statusupdate",
+        "bookings_feedback"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.85,
+      "source_file": "backend/routes/bookings.js"
+    },
+    {
+      "id": "interview_workflow",
+      "label": "Interview Workflow",
+      "nodes": [
+        "booking",
+        "dashboardstudent",
+        "dashboardinterviewer",
+        "interviewrequestcard",
+        "approvalcontrols"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/pages"
+    },
+    {
+      "id": "animation_components",
+      "label": "Animation Components",
+      "nodes": [
+        "springmotion",
+        "jellyscroll",
+        "ripplebutton"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components"
+    },
+    {
+      "id": "ui_kit",
+      "label": "UI Component Kit",
+      "nodes": [
+        "liquidglasspanel",
+        "ripplebutton",
+        "starrating",
+        "notificationitem"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/components"
+    }
+  ]
+}
